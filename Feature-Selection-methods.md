@@ -2,7 +2,6 @@ Filter Methods:
 ---
 - ReliefF
 - CFS
-- FCBF
 
 Wrapper Methods:
 ---
