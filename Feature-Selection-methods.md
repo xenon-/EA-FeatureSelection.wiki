@@ -31,4 +31,3 @@ For simple comparisons:
 ---
 - Random Grid Search
 - Hill climbing
-[Datsets](https://archive.ics.uci.edu/ml/datasets.html?format=&task=&att=&area=&numAtt=&numIns=&type=&sort=attUp&view=table)
